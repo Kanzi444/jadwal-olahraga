@@ -1,0 +1,6 @@
+{
+  "name": "Jadwal Fitnes",
+  "description": "Aplikasi jadwal latihan fitnes harian dan mingguan yang dipersonalisasi serta ditenagai oleh kecerdasan buatan (Gemini AI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
