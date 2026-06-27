@@ -35,7 +35,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ stats, workouts, onSelectD
               BERANDA UTAMA
             </span>
             <h2 className="text-5xl md:text-7xl font-black leading-none tracking-tighter text-white uppercase">
-              SIAPKAN <br className="hidden md:inline" /> <span className="text-lime-400 underline decoration-8 underline-offset-4">URAT OTOTMU!</span>
+              Project <br className="hidden md:inline" /> <span className="text-lime-400 underline decoration-8 underline-offset-4">gabut</span>
             </h2>
             <p className="text-zinc-300 max-w-2xl text-sm font-semibold uppercase tracking-wide leading-relaxed font-sans">
               Jaga konsistensi jadwal Anda demi puncak performa fisik. Atur porsi latihan secara mandiri atau gunakan asisten cerdas AI.
